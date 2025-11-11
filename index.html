@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Diamond Top-up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Free Fire Diamond Top-up</h1>
+        <form id="diamondForm">
+            <div class="form-group">
+                <label for="uid">Enter Free Fire UID:</label>
+                <input type="text" id="uid" name="uid" placeholder="e.g., 1234567890" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Select Diamond Pack:</label>
+                <select id="diamondPack" name="diamondPack" required>
+                    <option value="" disabled selected>Select Diamond Pack</option>
+                    <option value="2000">2000 Diamonds</option>
+                    <option value="2500">2500 Diamonds</option>
+                    <option value="3000">3000 Diamonds</option>
+                    <option value="5000">5000 Diamonds</option>
+                </select>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+
+    <!-- Popup -->
+    <div class="popup-overlay" id="popup">
+        <div class="popup-content">
+            <div class="loader"></div>
+            <div class="emoji-container" id="emojiContainer"></div>
+            <p id="popup-message">Fetching data...</p>
+            <button class="close-btn" id="closeBtn" style="display: none;">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
